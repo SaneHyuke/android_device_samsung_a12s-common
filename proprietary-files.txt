@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from SM-A217F (A217FXXSCDXE2).
+## are from SM-A127F (A127FXXSDDXJ5).
 
 # Audio
 vendor/etc/audio_board_info.xml
@@ -59,15 +59,13 @@ vendor/firmware/MCD_NACHO_slog.bin
 vendor/firmware/listenbackeffect.bin
 vendor/firmware/rxse.bin
 vendor/firmware/sb_others.bin
-vendor/firmware/setfile_4ha.bin
 vendor/firmware/setfile_gc02m1.bin
 vendor/firmware/setfile_gc02m1_macro.bin
 vendor/firmware/setfile_gm2.bin
-vendor/firmware/setfile_hi1336.bin
+vendor/firmware/setfile_gc5035.bin
 vendor/firmware/setfile_sr846.bin
 vendor/firmware/tdnr_GC02M1.json
-vendor/firmware/tdnr_HI1336.json
-vendor/firmware/tdnr_S5K4HA.json
+vendor/firmware/tdnr_GC5035.json
 vendor/firmware/tdnr_S5KGM2.json
 vendor/firmware/tdnr_SR846.json
 vendor/firmware/txse1.bin
