@@ -252,6 +252,16 @@ on post-fs-data
     chown system radio /sys/class/camera/rear/rear3_moduleid
     chown system radio /sys/class/camera/rear/rear3_tilt
 
+    ## Rear4 camera permission
+    chown system radio /sys/class/camera/rear/rear4_camfw
+    chown system radio /sys/class/camera/rear/rear4_camfw_full
+    chown system radio /sys/class/camera/rear/rear4_checkfw_user
+    chown system radio /sys/class/camera/rear/rear4_checkfw_factory
+    chown system system /sys/class/camera/rear/rear4_hwparam
+    chown cameraserver cameraserver /sys/class/camera/rear/rear4_sensorid_exif
+    chown cameraserver cameraserver /sys/class/camera/rear/rear4_sensorid
+    chown system radio /sys/class/camera/rear/rear4_moduleid
+
     # Access permission for input_suspend
     chown system system /sys/class/power_supply/battery/input_suspend
     chmod 0666 /sys/class/power_supply/battery/input_suspend
