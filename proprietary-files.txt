@@ -24,8 +24,6 @@ vendor/lib64/soundfx/libswdap.so
 
 # Audio (SoundBooster)
 vendor/etc/SoundBoosterParam.txt
-vendor/lib/lib_SoundBooster_ver1050.so
-vendor/lib64/lib_SoundBooster_ver1050.so
 
 # Audio Firmware
 vendor/firmware/AP_AUDIO_SLSI.bin

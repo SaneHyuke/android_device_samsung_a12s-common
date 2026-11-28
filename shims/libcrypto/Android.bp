@@ -13,6 +13,6 @@ cc_library_shared {
     },
     srcs: ["crypto.c"],
     compile_multilib: "64",
-    shared_libs: ["libcryptx"],
+    shared_libs: ["libcrypto"],
     vendor: true,
 }
