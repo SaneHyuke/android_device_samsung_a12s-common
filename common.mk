@@ -121,7 +121,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/init/init.exynos850.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.exynos850.rc \
     $(LOCAL_PATH)/configs/init/init.exynos850.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.exynos850.usb.rc \
     $(LOCAL_PATH)/configs/init/init.recovery.exynos850.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.exynos850.rc \
-    $(LOCAL_PATH)/configs/init/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc
+    $(LOCAL_PATH)/configs/init/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc \
+    $(LOCAL_PATH)/configs/init/bootlog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bootlog.rc \
+    $(LOCAL_PATH)/configs/init/bootlog.sh:$(TARGET_COPY_OUT_SYSTEM)/etc/bootlog.sh
 
 # Kernel
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false

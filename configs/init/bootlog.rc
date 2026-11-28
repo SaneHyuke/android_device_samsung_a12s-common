@@ -1,0 +1,8 @@
+service bootlog /system/bin/sh /system/etc/bootlog.sh
+    class core
+    user root
+    group root system cache
+    disabled
+
+on post-fs
+    start bootlog
