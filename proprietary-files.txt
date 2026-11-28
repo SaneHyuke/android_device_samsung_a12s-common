@@ -24,6 +24,8 @@ vendor/lib64/soundfx/libswdap.so
 
 # Audio (SoundBooster)
 vendor/etc/SoundBoosterParam.txt
+vendor/lib/lib_SoundBooster_ver1050.so|758f75ad5440482e4a3946fb79fe8155ccd3a2e7
+vendor/lib64/lib_SoundBooster_ver1050.so|d10073a71e4a299898006a7766ace330b19c4d1a
 
 # Audio Firmware
 vendor/firmware/AP_AUDIO_SLSI.bin
@@ -138,6 +140,8 @@ vendor/lib/sensors.grip.so
 vendor/lib/sensors.sensorhub.so
 vendor/lib64/sensors.grip.so
 vendor/lib64/sensors.sensorhub.so
+vendor/lib/libsensorndkbridge.so|8d23518eaac5c1026d15bd1002c305b23bdd6464
+vendor/lib64/libsensorndkbridge.so|fc2ff79132cf680ee155da448ccb9f1fb12fdfb0
 
 # TEEGRIS
 vendor/bin/tzdaemon
