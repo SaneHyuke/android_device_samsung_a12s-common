@@ -21,7 +21,8 @@ Value* VerifyBootloader(const char* name, State* state,
     }
 
     char ninth_char = bootloader[8];  // index 8 = 9th character
-    if (ninth_char == 'C') {
+    // A12 A127FXXSDDXJ5 and newer report binary D at index 8.
+    if (ninth_char >= 'D') {
         return StringValue("1");
     } else {
         return StringValue("0");
